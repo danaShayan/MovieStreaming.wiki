@@ -1,4 +1,3 @@
-Welcome to the MovieStreaming wiki!
 ![Screenshot_20220702-005835_MovieStreaming](https://user-images.githubusercontent.com/46072053/176964640-7a8e4f25-9e16-445d-a643-4ebaace234e9.jpg)
 
 ![Screenshot_20220702-005839_MovieStreaming](https://user-images.githubusercontent.com/46072053/176964664-d73506de-895b-4df7-bc9a-1ea772ceea90.jpg)
