@@ -1,8 +1,7 @@
 Welcome to the MovieStreaming wiki!
-![Screenshot_20220702-005856_MovieStreaming](https://user-images.githubusercontent.com/46072053/176964457-808eb3a1-9522-4f10-8849-97f879f97660.jpg)
-![Screenshot_20220702-005850_MovieStreaming](https://user-image
-![Screenshot_20220702-005844_MovieStreaming](https://user-images.githubusercontent.com/46072053/176964469-4b428f4e-45dd-4d85-8b5a-f63ff0fa305c.jpg)
-s.githubusercontent.com/46072053/176964465-4fdc3174-f931-416b-bda5-039033dd62c4.jpg)
-![Screenshot_20220702-005839_MovieStreaming](https://user-images.githubusercontent.com/46072053/176964475-94741e57-9984-488c-b8f2-e35bcefc7232.jpg)
-![Screenshot_20220702-005835_MovieStreaming](https://user-images.githubusercontent.com/46072053/176964481-0fb58580-6e5a-4041-99e5-c469ca520db7.jpg)
+![Screenshot_20220702-005835_MovieStreaming](https://user-images.githubusercontent.com/46072053/176964640-7a8e4f25-9e16-445d-a643-4ebaace234e9.jpg)
+![Screenshot_20220702-005839_MovieStreaming](https://user-images.githubusercontent.com/46072053/176964664-d73506de-895b-4df7-bc9a-1ea772ceea90.jpg)
+![Screenshot_20220702-005844_MovieStreaming](https://user-images.githubusercontent.com/46072053/176964703-2996a68f-ba1c-403e-a54a-ac2877c3913b.jpg)
+![Screenshot_20220702-005850_MovieStreaming](https://user-images.githubusercontent.com/46072053/176964724-5eb4e58b-a40d-4c8d-82d5-f6a3a7d5839d.jpg)
+![Screenshot_20220702-005856_MovieStreaming](https://user-images.githubusercontent.com/46072053/176964746-f0ba7b1f-b7dc-478a-a76e-84f25b274cd5.jpg)
 
